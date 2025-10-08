@@ -69,7 +69,11 @@
 <body class="bg-white">
 
     <!-- Header / Navigasyon --><header id="header" class="bg-transparent fixed top-0 left-0 w-full z-50 transition-all duration-300">
-        <div class="container mx-auto px-6 py-4 flex justify-end items-center">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div>
+                <span class="text-white font-semibold text-sm md:text-base uppercase tracking-wider block">2012'den Beri Sektörde Lider</span>
+                <span class="text-white text-xs md:text-sm tracking-wide uppercase">DOĞA MİMARLIK A.Ş</span>
+            </div>
             <nav class="hidden md:flex space-x-8">
                 <a href="#about" class="text-white hover:text-gold transition-colors">Ben Kimim?</a>
                 <a href="#projects" class="text-white hover:text-gold transition-colors">Projelerim</a>
@@ -570,4 +574,7 @@
     </script>
 </body>
 </html>
+
+
+
 
