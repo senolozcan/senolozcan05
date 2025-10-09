@@ -1,9 +1,8 @@
-
 <html lang="tr" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+    <title>Şenol Özcan - Girişimcilik ve Tecrübe</title>
     
     <!-- Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
     
@@ -64,6 +63,9 @@
         .modal {
             transition: opacity 0.3s ease;
         }
+        .video-modal-content {
+            aspect-ratio: 16 / 9;
+        }
     </style>
 </head>
 <body class="bg-white">
@@ -71,12 +73,16 @@
     <!-- Header / Navigasyon --><header id="header" class="bg-transparent fixed top-0 left-0 w-full z-50 transition-all duration-300">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <div>
-                <span class="text-white font-semibold text-sm md:text-base uppercase tracking-wider block">2012'den Beri Sektörde Lider</span>
-                <span class="text-white text-xs md:text-sm tracking-wide uppercase">DOĞA MİMARLIK A.Ş</span>
+                <span class="text-white font-semibold text-sm md:text-base uppercase tracking-wider block">1938'den Günümüze Sektörde Lider</span>
+                <span class="text-white text-sm md:text-base tracking-wide uppercase">DERİNSUDOĞA A.Ş</span>
             </div>
-            <nav class="hidden md:flex space-x-8">
+            <nav class="hidden md:flex space-x-6">
                 <a href="#about" class="text-white hover:text-gold transition-colors">Ben Kimim?</a>
+                <a href="#services" class="text-white hover:text-gold transition-colors">Hizmetlerimiz</a>
                 <a href="#projects" class="text-white hover:text-gold transition-colors">Projelerim</a>
+                <a href="#testimonials" class="text-white hover:text-gold transition-colors">Referanslar</a>
+                <a href="#faq" class="text-white hover:text-gold transition-colors">SSS</a>
+                <a href="#career" class="text-white hover:text-gold transition-colors">Kariyer</a>
                 <a href="#blog" class="text-white hover:text-gold transition-colors">Yazılarım</a>
                 <a href="#contact" class="text-white hover:text-gold transition-colors">İletişim</a>
             </nav>
@@ -85,10 +91,14 @@
             </button>
         </div>
         <!-- Mobil Menü --><div id="mobile-menu" class="hidden md:hidden bg-navy">
-            <a href="#about" class="block text-center text-white py-3 hover:bg-gold hover:text-navy transition-colors">Ben Kimim?</a>
-            <a href="#projects" class="block text-center text-white py-3 hover:bg-gold hover:text-navy transition-colors">Projelerim</a>
-            <a href="#blog" class="block text-center text-white py-3 hover:bg-gold hover:text-navy transition-colors">Yazılarım</a>
-            <a href="#contact" class="block text-center text-white py-3 hover:bg-gold hover:text-navy transition-colors">İletişim</a>
+            <a href="#about" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">Ben Kimim?</a>
+            <a href="#services" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">Hizmetlerimiz</a>
+            <a href="#projects" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">Projelerim</a>
+            <a href="#testimonials" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">Referanslar</a>
+            <a href="#faq" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">SSS</a>
+            <a href="#career" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">Kariyer</a>
+            <a href="#blog" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">Yazılarım</a>
+            <a href="#contact" class="block text-center text-white py-2 hover:bg-gold hover:text-navy transition-colors">İletişim</a>
         </div>
     </header>
 
@@ -100,8 +110,8 @@
         </div>
         <div class="hero-overlay"></div>
         <div class="relative z-10 px-4">
-            <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">
-                Şenol Özcan
+            <h1 class="font-bold leading-tight mb-4">
+                <span class="block text-5xl md:text-7xl uppercase">Şenol Özcan</span>
                 <span class="block text-gold text-3xl md:text-5xl mt-2">Girişimcilik ve Tecrübenin Buluşma Noktası</span>
             </h1>
             <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8">
@@ -126,14 +136,78 @@
         </div>
     </section>
 
-    <!-- Projelerim Bölümü --><section id="projects" class="py-20 bg-white">
+    <!-- Hizmetlerimiz Bölümü --><section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-4xl font-bold text-navy">Hizmetlerimiz</h2>
+                <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center p-6 border-2 border-gray-100 rounded-lg hover:shadow-xl hover:border-gold transition-all duration-300 reveal">
+                    <div class="inline-block p-4 bg-gold text-navy rounded-full mb-4">
+                        <i data-lucide="key"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Anahtar Teslim Projeler</h3>
+                    <p class="text-gray-600">Fikirden teslime kadar tüm inşaat süreçlerini sizin için yönetiyor, hayallerinizdeki projeleri gerçeğe dönüştürüyoruz.</p>
+                </div>
+                <div class="text-center p-6 border-2 border-gray-100 rounded-lg hover:shadow-xl hover:border-gold transition-all duration-300 reveal">
+                    <div class="inline-block p-4 bg-gold text-navy rounded-full mb-4">
+                        <i data-lucide="home"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Kentsel Dönüşüm Danışmanlığı</h3>
+                    <p class="text-gray-600">Riskli yapılarınızı, modern ve güvenli yaşam alanlarına dönüştürmek için hukuki ve teknik süreçlerde size yol gösteriyoruz.</p>
+                </div>
+                <div class="text-center p-6 border-2 border-gray-100 rounded-lg hover:shadow-xl hover:border-gold transition-all duration-300 reveal">
+                    <div class="inline-block p-4 bg-gold text-navy rounded-full mb-4">
+                        <i data-lucide="clipboard-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Proje Yönetimi ve Kontrol</h3>
+                    <p class="text-gray-600">Projelerinizin bütçe, zaman ve kalite hedeflerine uygun şekilde ilerlemesi için profesyonel yönetim hizmetleri sunuyoruz.</p>
+                </div>
+                <div class="text-center p-6 border-2 border-gray-100 rounded-lg hover:shadow-xl hover:border-gold transition-all duration-300 reveal">
+                    <div class="inline-block p-4 bg-gold text-navy rounded-full mb-4">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Gayrimenkul Yatırım Danışmanlığı</h3>
+                    <p class="text-gray-600">Piyasa analizleri ve tecrübelerimizle, en doğru ve kârlı gayrimenkul yatırımını yapmanız için size özel stratejiler geliştiriyoruz.</p>
+                </div>
+                <div class="text-center p-6 border-2 border-gray-100 rounded-lg hover:shadow-xl hover:border-gold transition-all duration-300 reveal">
+                    <div class="inline-block p-4 bg-gold text-navy rounded-full mb-4">
+                        <i data-lucide="pencil-ruler"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Mimari Tasarım ve Uygulama</h3>
+                    <p class="text-gray-600">Estetik ve fonksiyonelliği bir araya getiren özgün mimari tasarımlar hazırlıyor ve uygulamasını titizlikle gerçekleştiriyoruz.</p>
+                </div>
+                <div class="text-center p-6 border-2 border-gray-100 rounded-lg hover:shadow-xl hover:border-gold transition-all duration-300 reveal">
+                    <div class="inline-block p-4 bg-gold text-navy rounded-full mb-4">
+                        <i data-lucide="building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Gayrimenkul Geliştirme</h3>
+                    <p class="text-gray-600">Arsa aşamasından başlayarak, lokasyonun potansiyelini en üst düzeye çıkaran, katma değeri yüksek projeler geliştiriyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projelerim Bölümü --><section id="projects" class="py-20 bg-gray-50">
         <div class="container mx-auto px-6">
             <div class="text-center mb-12 reveal">
                 <h2 class="text-4xl font-bold text-navy">Projelerim</h2>
                 <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
             </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Proje Kartı 1 --><div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
+                <!-- YENİ PROJE KARTI --><div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop" alt="Mahmutşevket Paşa Mahallesi Özcan İnşaat" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-xl font-semibold text-navy pr-2">Özcan İnşaat - Mahmutşevket Paşa</h3>
+                            <span class="text-xs font-semibold inline-block py-1 px-2 uppercase rounded-full text-sky-600 bg-sky-200 whitespace-nowrap">Devam Ediyor</span>
+                        </div>
+                        <p class="text-gray-600 mb-4 text-sm">İstanbul Şişli'nin kalbinde, kentsel dönüşüm kapsamında modern ve güvenli bir yaşam alanı inşa ediliyor. Aileler için ideal bir yatırım.</p>
+                        <button data-project-id="7" class="project-details-btn text-gold font-semibold hover:underline">Detaylar →</button>
+                    </div>
+                </div>
+                <!-- Proje Kartı 1 --><div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
                     <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1974&auto=format&fit=crop" alt="Amasya Yeşil Vadi Konakları" class="w-full h-56 object-cover">
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-2">
@@ -144,7 +218,7 @@
                         <button data-project-id="1" class="project-details-btn text-gold font-semibold hover:underline">Detaylar →</button>
                     </div>
                 </div>
-                <!-- Proje Kartı 3 --><div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
+                <!-- Proje Kartı 3 --><div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
                     <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop" alt="Merzifon Modern Sanayi Sitesi" class="w-full h-56 object-cover">
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-2">
@@ -155,7 +229,7 @@
                         <button data-project-id="3" class="project-details-btn text-gold font-semibold hover:underline">Detaylar →</button>
                     </div>
                 </div>
-                 <!-- Diğer Proje Kartları --><div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
+                 <!-- Diğer Proje Kartları --><div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
                     <img src="https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?q=80&w=2070&auto=format&fit=crop" alt="Yalıboyu Konakları Restorasyonu" class="w-full h-56 object-cover">
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-2">
@@ -166,7 +240,7 @@
                         <button data-project-id="4" class="project-details-btn text-gold font-semibold hover:underline">Detaylar →</button>
                     </div>
                 </div>
-                <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
                     <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=2070&auto=format&fit=crop" alt="Gümüşhacıköy İş ve Yaşam Merkezi" class="w-full h-56 object-cover">
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-2">
@@ -177,7 +251,7 @@
                         <button data-project-id="5" class="project-details-btn text-gold font-semibold hover:underline">Detaylar →</button>
                     </div>
                 </div>
-                <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 reveal">
                     <img src="https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?q=80&w=1974&auto=format&fit=crop" alt="Çorum Eko-Turizm Çiftliği" class="w-full h-56 object-cover">
                     <div class="p-6">
                          <div class="flex justify-between items-start mb-2">
@@ -192,6 +266,138 @@
         </div>
     </section>
     
+    <!-- Müşteri Yorumları Bölümü --><section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-4xl font-bold text-navy">Müşteri Yorumları</h2>
+                <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-lg shadow-lg reveal">
+                    <p class="text-gray-600 italic mb-4">"Kentsel dönüşüm sürecinde başından sonuna kadar bize verdikleri destek ve şeffaf iletişimleri için minnettarız. Yeni evimiz hem çok güvenli hem de çok modern."</p>
+                    <div class="flex items-center">
+                        <img class="w-12 h-12 rounded-full mr-4" src="https://placehold.co/100x100/E2E8F0/4A5568?text=A.Y." alt="Avatar">
+                        <div>
+                            <p class="font-bold text-navy">Ahmet Yılmaz</p>
+                            <p class="text-sm text-gray-500">Mahmutşevket Paşa Projesi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-lg reveal">
+                    <p class="text-gray-600 italic mb-4">"DERİNSUDOĞA A.Ş, söz verdiği tarihte ve kalitede projemizi teslim etti. Profesyonel ekipleri sayesinde tüm süreç sorunsuz ilerledi. Kesinlikle tavsiye ederim."</p>
+                    <div class="flex items-center">
+                        <img class="w-12 h-12 rounded-full mr-4" src="https://placehold.co/100x100/E2E8F0/4A5568?text=F.K." alt="Avatar">
+                        <div>
+                            <p class="font-bold text-navy">Fatma Kaya</p>
+                            <p class="text-sm text-gray-500">Yeşil Vadi Konakları</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg shadow-lg reveal">
+                    <p class="text-gray-600 italic mb-4">"Sanayi sitemizdeki yeni dükkanımız için yaptıkları yatırım, işimizi büyütmemizde kilit rol oynadı. Modern ve kullanışlı bir iş yeri oldu."</p>
+                    <div class="flex items-center">
+                        <img class="w-12 h-12 rounded-full mr-4" src="https://placehold.co/100x100/E2E8F0/4A5568?text=M.D." alt="Avatar">
+                        <div>
+                            <p class="font-bold text-navy">Mustafa Demir</p>
+                            <p class="text-sm text-gray-500">Merzifon Sanayi Sitesi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- YENİ: Sıkça Sorulan Sorular (SSS) Bölümü --><section id="faq" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-4xl font-bold text-navy">Sıkça Sorulan Sorular</h2>
+                <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
+            </div>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="faq-item bg-white border border-gray-200 rounded-lg reveal">
+                    <button class="faq-question flex justify-between items-center w-full p-5 text-left font-semibold text-navy text-lg">
+                        <span>Kentsel dönüşüm süreci nasıl işliyor?</span>
+                        <i data-lucide="chevron-down" class="transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                        <p class="p-5 pt-0 text-gray-600">Süreç, binanızın risk tespitiyle başlar. Anlaşma sağlanan mülk sahipleriyle sözleşmeler imzalanır, ardından tahliye ve yıkım işlemleri gerçekleştirilir. Son olarak, modern ve güvenli yeni binanızın inşaatına başlanır. Tüm bu hukuki ve teknik süreçlerde size rehberlik ediyoruz.</p>
+                    </div>
+                </div>
+                 <div class="faq-item bg-white border border-gray-200 rounded-lg reveal">
+                    <button class="faq-question flex justify-between items-center w-full p-5 text-left font-semibold text-navy text-lg">
+                        <span>Yatırım için hangi bölgeleri öneriyorsunuz?</span>
+                        <i data-lucide="chevron-down" class="transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                        <p class="p-5 pt-0 text-gray-600">Yatırım tavsiyelerimiz, bütçeniz ve beklentilerinize göre kişiselleştirilir. Genellikle gelişim potansiyeli yüksek, ulaşım akslarına yakın ve kentsel dönüşümün yoğunlaştığı bölgeleri önceliklendiriyoruz. Detaylı analiz için bizimle iletişime geçebilirsiniz.</p>
+                    </div>
+                </div>
+                 <div class="faq-item bg-white border border-gray-200 rounded-lg reveal">
+                    <button class="faq-question flex justify-between items-center w-full p-5 text-left font-semibold text-navy text-lg">
+                        <span>Projelerinizde kullanılan malzemelerin kalitesi nedir?</span>
+                        <i data-lucide="chevron-down" class="transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                        <p class="p-5 pt-0 text-gray-600">Tüm projelerimizde, TSE standartlarına uygun, A sınıfı ve uzun ömürlü malzemeler kullanmayı taahhüt ediyoruz. Kalite, güvenliğin ve konforun temelidir ve bu konuda asla taviz vermiyoruz.</p>
+                    </div>
+                </div>
+                <div class="faq-item bg-white border border-gray-200 rounded-lg reveal">
+                    <button class="faq-question flex justify-between items-center w-full p-5 text-left font-semibold text-navy text-lg">
+                        <span>Ödeme seçenekleri ve kredi olanakları hakkında bilgi alabilir miyim?</span>
+                        <i data-lucide="chevron-down" class="transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+                        <p class="p-5 pt-0 text-gray-600">Projelerimize özel olarak kişiye özel ödeme planları sunuyoruz. Ayrıca, anlaşmalı olduğumuz bankalar aracılığıyla avantajlı faiz oranlarıyla konut kredisi kullanma imkanı sağlıyoruz. Size en uygun çözümü bulmak için satış ofisimize bekleriz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kariyer Bölümü --><section id="career" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-4xl font-bold text-navy">Kariyer</h2>
+                <div class="w-24 h-1 bg-gold mx-auto mt-4"></div>
+            </div>
+            <div class="max-w-4xl mx-auto text-center">
+                <p class="text-lg text-gray-700 mb-8 reveal">DERİNSUDOĞA A.Ş olarak, başarımızın arkasındaki en büyük gücün yetenekli ve tutkulu ekibimiz olduğuna inanıyoruz. Sürekli öğrenmeyi, gelişimi ve yeniliği destekleyen bir çalışma ortamı sunuyoruz. Siz de bu dinamik ailenin bir parçası olmak isterseniz, açık pozisyonlarımızı inceleyebilir veya genel başvuru yapabilirsiniz.</p>
+                
+                <div class="text-left bg-gray-50 p-8 rounded-lg shadow-lg mb-8 reveal">
+                    <h3 class="text-2xl font-bold text-navy mb-6">Açık Pozisyonlar</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center pb-4 border-b">
+                            <div>
+                                <h4 class="font-semibold text-lg text-navy">Proje Müdürü</h4>
+                                <p class="text-gray-600">Amasya / Merkez Ofis</p>
+                            </div>
+                            <a href="#contact" class="bg-gold text-navy font-semibold py-2 px-4 rounded-lg hover:bg-yellow-400 transition-colors">Başvur</a>
+                        </div>
+                        <div class="flex justify-between items-center pb-4 border-b">
+                             <div>
+                                <h4 class="font-semibold text-lg text-navy">Şantiye Şefi</h4>
+                                <p class="text-gray-600">İstanbul / Şişli Projesi</p>
+                            </div>
+                            <a href="#contact" class="bg-gold text-navy font-semibold py-2 px-4 rounded-lg hover:bg-yellow-400 transition-colors">Başvur</a>
+                        </div>
+                         <div class="flex justify-between items-center">
+                             <div>
+                                <h4 class="font-semibold text-lg text-navy">Satış Danışmanı</h4>
+                                <p class="text-gray-600">Amasya / Merkez Ofis</p>
+                            </div>
+                            <a href="#contact" class="bg-gold text-navy font-semibold py-2 px-4 rounded-lg hover:bg-yellow-400 transition-colors">Başvur</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <p class="text-gray-700 mb-4">Size uygun bir pozisyon bulamadınız mı?</p>
+                    <a href="mailto:ik@derinsudoga.com.tr" class="bg-navy text-white font-semibold py-3 px-8 rounded-lg hover:bg-gray-800 transition-colors text-lg">Genel Başvuru Yap</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Yazılarım / Bilgi Köşesi --><section id="blog" class="py-20 bg-gray-50">
         <div class="container mx-auto px-6">
             <div class="text-center mb-12 reveal">
@@ -290,6 +496,20 @@
 
         // Proje Verileri
         const projectsData = {
+            "7": {
+                title: "Özcan İnşaat - Mahmutşevket Paşa",
+                image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop",
+                status: "Devam Ediyor",
+                statusColor: "sky",
+                longDescription: "İstanbul'un merkezi lokasyonlarından Şişli, Mahmutşevket Paşa Mahallesi'nde kentsel dönüşüm vizyonuyla hayata geçirilen projemiz, modern mimarisi ve yüksek inşaat kalitesiyle öne çıkmaktadır. Deprem yönetmeliğine uygun, sağlam ve güvenli yapılar sunan projemiz, hem yatırımcılar hem de oturum amaçlı alıcılar için kaçırılmayacak bir fırsattır.",
+                details: {
+                    "Konum": "İstanbul, Şişli, Mahmutşevket Paşa Mah.",
+                    "Proje Tipi": "Kentsel Dönüşüm Konut Projesi",
+                    "Daire Sayısı": "40",
+                    "Proje Durumu": "İnşaat Devam Ediyor",
+                    "Tahmini Bitiş": "2026 Sonu",
+                }
+            },
             "1": {
                 title: "Amasya Yeşil Vadi Konakları",
                 image: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1974&auto=format&fit=crop",
@@ -351,7 +571,7 @@
                 image: "https://images.unsplash.com/photo-1613977257365-aaae5a9817ff?q=80&w=1974&auto=format&fit=crop",
                 status: "Planlama",
                 statusColor: "amber",
-                longDescription: "Doğal yaşam ve sürdürülebilirlik ilkeleri üzerine kurulu bu vizyoner proje, Çorum'un verimli arazilerinde hayata geçirilecektir. Proje kapsamında, organik tarım alanları, hayvan çiftliği, yöresel ürünlerin satılacağı bir pazar yeri ve misafirlerin konaklayabileceği ahşap bungalov evler yer alacaktır. Amaç, hem yerel ekonomiyi desteklemek hem de doğa ile iç içe bir tatil deneyimi sunmaktır.",
+                longDescription: "Doğal yaşam ve sürdürülebilirlik ilkeleri üzerine kurulu bu vizyoner proje, Çorum'un verimli arazilerinde hayata geçirilecektir. Proje kapsamında, organik tarım alanları, hayvan çiftliği, yöresel ürünlerin satılacağı bir pazar yeri ve misafirlerin konaklayabileceği ahda p bungalov evler yer alacaktır. Amaç, hem yerel ekonomiyi desteklemek hem de doğa ile iç içe bir tatil deneyimi sunmaktır.",
                 details: {
                     "Konum": "Çorum",
                     "Proje Tipi": "Eko-Turizm Tesisi",
@@ -428,8 +648,6 @@
                 var elementVisible = 150;
                 if (elementTop < windowHeight - elementVisible) {
                     reveals[i].classList.add('active');
-                } else {
-                    // reveals[i].classList.remove('active'); // Animasyonun tekrarlanması istenirse bu satır açılabilir
                 }
             }
         }
@@ -449,6 +667,7 @@
         const modalContent = document.getElementById('modal-content');
         const projectDetailButtons = document.querySelectorAll('.project-details-btn');
         const blogDetailButtons = document.querySelectorAll('.blog-details-btn');
+        const videoThumbnails = document.querySelectorAll('.video-thumbnail');
 
         const colorMap = {
             emerald: { text: 'text-emerald-800', bg: 'bg-emerald-100' },
@@ -513,9 +732,27 @@
             showModal();
         }
 
-        const showModal = () => {
+        const openVideoModal = (videoId) => {
+            modalContent.innerHTML = `
+                <div class="relative video-modal-content w-full bg-black">
+                    <button id="modal-close-btn" class="absolute -top-10 right-0 bg-transparent rounded-full p-2">
+                        <i data-lucide="x" class="w-8 h-8 text-white"></i>
+                    </button>
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/${videoId}?autoplay=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            `;
+            showModal(true);
+        };
+
+        const showModal = (isVideo = false) => {
              // Yeni eklenen kapatma butonu için iconu tekrar oluştur
             lucide.createIcons();
+            
+            if (isVideo) {
+                 modalContent.classList.add("bg-transparent", "shadow-none");
+            } else {
+                 modalContent.classList.remove("bg-transparent", "shadow-none");
+            }
 
             modal.classList.remove('hidden');
             setTimeout(() => {
@@ -534,6 +771,7 @@
             document.body.style.overflow = ''; // Kaydırmayı geri aç
             setTimeout(() => {
                 modal.classList.add('hidden');
+                modalContent.innerHTML = ''; // Videonun arkada oynamasını engelle
             }, 300); // animasyonun bitmesini bekle
         };
 
@@ -553,6 +791,55 @@
                 const postData = blogPostsData[postId];
                 if (postData) {
                     openBlogModal(postData);
+                }
+            });
+        });
+
+        videoThumbnails.forEach(thumb => {
+            thumb.addEventListener('click', () => {
+                const videoId = thumb.dataset.videoId;
+                if(videoId) {
+                    openVideoModal(videoId);
+                }
+            });
+        });
+
+        // SSS (FAQ) Akordiyon İşlevselliği
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+            
+            question.addEventListener('click', () => {
+                const icon = question.querySelector('svg'); // Select the svg after it's created
+                const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+
+                // Close all other items for a classic accordion effect
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        const otherAnswer = otherItem.querySelector('.faq-answer');
+                        const otherIcon = otherItem.querySelector('.faq-question svg');
+                        if (otherAnswer) {
+                           otherAnswer.style.maxHeight = '0px';
+                        }
+                        if (otherIcon) {
+                            otherIcon.classList.remove('rotate-180');
+                        }
+                    }
+                });
+
+                // Open or close the clicked item
+                if (isOpen) {
+                    answer.style.maxHeight = '0px';
+                    if (icon) {
+                       icon.classList.remove('rotate-180');
+                    }
+                } else {
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    if (icon) {
+                       icon.classList.add('rotate-180');
+                    }
                 }
             });
         });
